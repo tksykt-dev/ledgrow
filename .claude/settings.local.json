@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__705b6884-f7f2-4c98-8d0f-646ea92a8d90__label_thread",
+      "Bash(mkdir -p ~/.claude/skills/invoice-create)",
+      "Bash(brew install *)"
+    ]
+  }
+}
